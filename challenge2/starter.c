@@ -15,6 +15,7 @@ int division(int a, int b){
 }
 
 void test(){
+    printf("Calculadora inicializada.\n");
     // Suma
     assert(suma(2, 3) == 5);
     assert(suma(2, -3) == -1);
@@ -31,11 +32,10 @@ void test(){
     assert(division(3, 2) == 3/2);
     assert(division(3, -2) == -3/2);
     assert(division(-3, -2) == 3/2);
+    printf("Test pasado.\n");
 }
 
 int main() {
-    printf("Calculadora inicializada.\n");
     test();
-    printf("Test pasado.\n");
     return 0;
 }
